@@ -1,0 +1,47 @@
+
+body {
+   background:#24353f;
+}
+
+h1 {
+    color: #17a2b8;
+}
+
+.login,
+nav,
+.username-div {
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+    background:#24353f;
+}
+
+label {
+    color: #ced4da !important;
+    background-color: transparent;
+    
+}
+
+#signinEmail,
+#signinPassword {
+    color: #17a2b8;
+}
+
+nav {
+   background:#24353f !important;
+}
+.box {
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+    background:#24353f;
+}
+a:hover{
+    text-decoration: underline !important;
+}
+
+input{
+    color: white !important;
+    
+    background-color: transparent !important;
+
+}
+input::placeholder{
+    color: #ced4da !important;
+}

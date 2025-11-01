@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <nav class="navbar fixed-top">
+        <div class="container">
+            <a class="navbar-brand text-white">SMART LOGIN</a>
+            <button onclick="logout()" class="btn btn-outline-danger">Log out</button>
+        </div>
+    </nav>
+    <div class="vh-100 d-flex align-items-center">
+        <div class="m-auto text-center w-50 p-5 text-warning box">
+            <h1 id="username">Welcome</h1>
+            <p>This is your home page</p>
+        </div>
+    </div>
+    <script src="./js/all.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+    <script>
+        var currentUser = localStorage.getItem('currentUser');
+        if (!currentUser) {
+            location.replace('index.html');
+        } else {
+            document.getElementById('username').innerText = "Welcome " + currentUser;
+        }
+    </script>
+</body>
+</html>

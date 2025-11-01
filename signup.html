@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/media.css">
+</head>
+
+<body>
+    <div id="main" class="p-5">
+        <div class="login container rounded w-75 p-5 text-white text-center box">
+            <h1 class="mb-4">Smart Login System</h1>
+            <div class=" p-2">
+                <input type="text" class="form-control shadow" id="signupName"  placeholder="Enter Your Name">
+            </div>
+            <div class=" p-2">
+                <input type="email" class="form-control shadow" id="signupEmail" placeholder="Enter Email address">
+            </div>
+            <div class="p-2">
+                <input type="password" class="form-control shadow" id="signupPassword" placeholder="Password">
+            </div>
+            <p id="exist" class="p-2"></p>
+            <button onclick="signUp()" type="button" class="btn btn-outline-info w-100 mb-3">Sign Up</button>
+            <p class="text-white">You have an account?
+                <a class="text-white text-decoration-none" href="index.html">Sign In</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="./js/all.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+
+</body>
+
+</html>
